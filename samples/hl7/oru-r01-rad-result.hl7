@@ -1,0 +1,7 @@
+MSH|^~\&|RIS|RADIOLOGY|EPIC|HOSPITAL_MAIN|20260606143022||ORU^R01|MSG00034|P|2.5
+PID|1||MRN123456^^^HOSPITAL^MR||DOE^JANE^M||19850315|F
+PV1|1|I|3W^301^A^HOSPITAL_MAIN
+OBR|1|PO998877^EPIC|FN112233^RIS|71250^CT CHEST WO CONTRAST^CPT4|||20260606113000|20260606120000||||||||DR1234^SMITH^ROBERT^J^MD|||||1.2.840.113619.2.1.1.322.1.1.1.1||20260606142300|||F||^^^20260606113000^^R||||||DR5678^JONES^EMILY^A^MD
+OBX|1|TX|FINDINGS||The lungs are clear. No focal consolidation or pleural effusion. The cardiomediastinal silhouette is within normal limits. No pulmonary nodules identified.||||||F
+OBX|2|TX|IMPRESSION||No acute cardiopulmonary process.||||||F
+OBX|3|TX|TECHNIQUE||Axial CT images of the chest were obtained without intravenous contrast.||||||F
